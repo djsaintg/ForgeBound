@@ -56,6 +56,33 @@ update path that does it in one step.
 
 ---
 
+## Backlog — art style (unscheduled)
+
+### 🖋️ Ink & flat colour look
+Give the Vale a hand-drawn, cel-shaded feel: dark ink outlines round every
+shape, flat colours with a single shadow tone, and a softer, slightly muted
+palette. Kept recognisably ForgeBound: its own colours and shapes, only
+drawn in that style.
+
+- **Rule:** all art stays drawn in code by us, as today. No models,
+  textures or sprites from other games, ever (the repo is MIT and gets
+  forked).
+- **Step 1, style layer (medium):** one shared place in the drawing code
+  (`render.ts` / `figure.ts`) that adds the outline pass, the single shadow
+  band and the new palette, so every entity picks it up at once. Biggest
+  change in feel for the effort.
+- **Step 2, hand-drawn touch (small–medium):** a slight wobble on lines
+  and a faint paper texture over the world.
+- **Step 3, redraw the cast (large):** characters, buildings (`village.ts`)
+  and creatures (`creatures.ts`) redrawn to suit the style, a few at a time
+  across releases.
+- **Try first:** step 1 on the village square only, uncommitted, with
+  before/after screenshots, before deciding to go further.
+- **Watch:** outlines double the draw calls per shape; check frame time on
+  the travel laptop (tecra) before rolling it out everywhere.
+
+---
+
 ## v0.5.1 — The Wildwood (planned)
 
 v0.5.0 shipped the wider realm's groundwork: the Vale at ~5× its old area,
