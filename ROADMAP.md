@@ -83,6 +83,49 @@ drawn in that style.
 
 ---
 
+## Backlog — direction: survival-crafting (unscheduled, idea 2026-12-15)
+
+### 🐉 Our own survival-crafting take on the skilling RPG
+Inspired by the open-world survival-crafting RPGs (David named *RuneScape:
+Dragonwilds* as the feel he likes): grow ForgeBound from "train skills in the
+Vale" into "survive, build and push back a threat in the wilds", in our own
+style. Genre and mechanics only: our own world, names, story, creatures and
+art. Nothing copied from any game (the repo is MIT and gets forked).
+
+- **Keep:** 2D, one HTML file, offline, single-player. A move to 3D would be a
+  full rewrite, so it's out of scope for this idea.
+- **Step 1, survival meters (medium):** hunger and stamina that food and rest
+  refill, so cooking, fishing and farming matter beyond XP. Gentle by default,
+  with an option to turn them off.
+- **Step 2, build your own place (large):** gather timber/stone, place walls,
+  floors, a workbench, storage and a bed on a grid in a claimable plot. Ties in
+  with Construction from the later-skills list.
+- **Step 3, crafting tree (medium):** a workbench recipe book that unlocks with
+  skill levels (tools → better tools → stations), feeding the Crafting and
+  Fletching plans already on this roadmap.
+- **Step 4, a threat with a story (large):** an original menace stirring
+  beyond the Vale (ours to design, a dragon-like terror is fine as a type),
+  with camps to clear and raids on your base, building to a final fight.
+- **Day/night (small–medium):** darker nights with tougher creatures; pairs
+  well with the ink look above.
+- **Try first:** step 1 alone, behind a setting, to see if the loop feels more
+  alive before committing to building or raids.
+- **Where to build it (David's preference):** rather than reshaping
+  ForgeBound itself, either
+  - **fork ForgeBound** and grow the survival-crafting version there, keeping
+    the original as it is, or
+  - **start a new game** that carries the name on, e.g. *ForgeBound:
+    Remastered* (placeholder name), reusing what works (skills, save system,
+    drawing code) as a starting point.
+
+  Either way it's a separate project, so it would take one of the two current
+  project slots in `focus.md` when it starts. In its own project, the "stays
+  2D / one file" limits above are up for rethinking.
+- **Open question:** does this replace the current v0.6.0 village plans, or
+  come after them? (Less pressing if it lives in a fork or a new game.)
+
+---
+
 ## v0.5.1 — The Wildwood (planned)
 
 v0.5.0 shipped the wider realm's groundwork: the Vale at ~5× its old area,
